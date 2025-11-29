@@ -1,0 +1,30 @@
+{
+  "name": "lexicon",
+  "version": "0.1.0",
+  "description": "Lexicon CLI makes it easy to wire any custom AI API/model into a Codex-like developer experience.",
+  "main": "src/cli.js",
+  "bin": {
+    "lexicon": "./bin/lexicon.js"
+  },
+  "scripts": {
+    "dev": "node ./src/cli.js",
+    "test": "node ./src/cli.js --help"
+  },
+  "keywords": [
+    "cli",
+    "ai",
+    "codex",
+    "lexicon"
+  ],
+  "author": "Lexicon CLI",
+  "license": "MIT",
+  "type": "commonjs",
+  "files": [
+    "bin",
+    "src",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
